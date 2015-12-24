@@ -1,7 +1,7 @@
 Welcome to the CloverGrowerPro wiki!
 
 ### Installation
-CloverGrowerPro is ment to run in console therefor the proper way to install it is using the git command. Run Terminal.app, enter the directory where you want to install CloverGrowerPro and type:
+CloverGrowerPro is meant to run in console, so it is recommended that you install it using the git command. Run Terminal.app, enter the directory where you want to install CloverGrowerPro, and type:
 ```
 git clone git://github.com/JrCs/CloverGrowerPro.git
 ```
@@ -11,10 +11,10 @@ Running CloverGrowerPro for the first time requires you to answer few simple que
 cd CloverGrowerPro
 ./CloverGrowerPro.sh
 ```
-After you have completed the configuration and initial environment setup the `cloverpro` symbolic link will be created for the ease of use.
+After you have completed the configuration and initial environment setup the `cloverpro` symbolic link will be created for ease of use.
 
 ### CloverGrowerPro options
-You can use extra option with `cloverpro` command:
+You can enable various options with the `cloverpro` command:
 
 ```
   -r, --revision         compile a specific Clover revision
